@@ -1,0 +1,525 @@
+import { t as e } from "./rolldown-runtime.B3Ac26FU.mjs";
+import {
+  A as t,
+  C as n,
+  D as r,
+  N as i,
+  c as a,
+  g as o,
+  k as s,
+  l as c,
+  o as l,
+  v as u,
+} from "./react.BUGVdSKZ.mjs";
+import { S as d, a as f, r as p, t as m } from "./motion.0r-HEMAl.mjs";
+import {
+  C as h,
+  M as g,
+  N as _,
+  Z as v,
+  _ as y,
+  b,
+  ct as x,
+  nt as S,
+  ot as C,
+  r as w,
+  s as T,
+  st as E,
+  u as D,
+  w as O,
+  y as k,
+  z as A,
+} from "./framer.LietFjH4.mjs";
+var j,
+  M,
+  N,
+  P = e(() => {
+    (A(),
+      O.loadFonts([]),
+      (j = []),
+      (M = [
+        `.framer-cZTlO .framer-styles-preset-3650x3:not(.rich-text-wrapper), .framer-cZTlO .framer-styles-preset-3650x3.rich-text-wrapper a { --framer-link-current-text-color: var(--token-d78b7170-e8a8-49df-98b5-efb8cb103f1d, #ffe9b1) /* {"name":"Color 04"} */; --framer-link-current-text-decoration: none; --framer-link-hover-text-color: var(--token-46e17a63-d162-41b0-b549-6ac9d17e8549, #7551dd) /* {"name":"Primary Color"} */; --framer-link-hover-text-decoration: none; --framer-link-text-color: #ffffff; --framer-link-text-decoration: none; }`,
+      ]),
+      (N = `framer-cZTlO`));
+  });
+function F(e, ...t) {
+  let n = {};
+  return (t?.forEach((t) => t && Object.assign(n, e[t])), n);
+}
+var I,
+  L,
+  R,
+  z,
+  B,
+  V,
+  H,
+  U,
+  W,
+  G,
+  K,
+  q,
+  J,
+  Y,
+  X = e(() => {
+    (l(),
+      A(),
+      m(),
+      n(),
+      P(),
+      (I = x(d.div)),
+      (L = [`Wly5l3Qm2`, `Cc6u_c_NJ`, `B8mozmnD_`, `hHQocHGU0`]),
+      (R = `framer-sHXjm`),
+      (z = {
+        B8mozmnD_: `framer-v-3364iy`,
+        Cc6u_c_NJ: `framer-v-pgz7w7`,
+        hHQocHGU0: `framer-v-qm3q4g`,
+        Wly5l3Qm2: `framer-v-16ik1i3`,
+      }),
+      (B = { delay: 0, duration: 0.15, ease: [0.12, 0.23, 0.5, 1], type: `tween` }),
+      (V = {
+        opacity: 0,
+        rotate: 0,
+        rotateX: 0,
+        rotateY: 0,
+        scale: 1,
+        skewX: 0,
+        skewY: 0,
+        transformPerspective: 1200,
+        x: 0,
+        y: 50,
+      }),
+      (H = { damping: 60, delay: 0, mass: 1, stiffness: 400, type: `spring` }),
+      (U = ({ value: e, children: n }) => {
+        let r = s(f),
+          i = e ?? r.transition,
+          o = t(() => ({ ...r, transition: i }), [JSON.stringify(i)]);
+        return a(f.Provider, { value: o, children: n });
+      }),
+      (W = { Desktop: `Wly5l3Qm2`, Laptop: `B8mozmnD_`, Phone: `Cc6u_c_NJ`, Tablet: `hHQocHGU0` }),
+      (G = d.create(i)),
+      (K = ({ height: e, id: t, width: n, ...r }) => ({
+        ...r,
+        variant: W[r.variant] ?? r.variant ?? `Wly5l3Qm2`,
+      })),
+      (q = (e, t) => (e.layoutDependency ? t.join(`-`) + e.layoutDependency : t.join(`-`))),
+      (J = E(
+        o(function (e, t) {
+          let n = r(null),
+            o = t ?? n,
+            s = u(),
+            { activeLocale: l, setLocale: f } = S(),
+            m = v(),
+            { style: g, className: b, layoutId: x, variant: w, ...E } = K(e),
+            {
+              baseVariant: O,
+              classNames: k,
+              clearLoadingGesture: A,
+              gestureHandlers: j,
+              gestureVariant: M,
+              isLoading: P,
+              setGestureState: W,
+              setVariant: J,
+              variants: Y,
+            } = C({
+              cycleOrder: L,
+              defaultVariant: `Wly5l3Qm2`,
+              ref: o,
+              variant: w,
+              variantClassNames: z,
+            }),
+            X = q(e, Y),
+            Z = h(R, N);
+          return a(p, {
+            id: x ?? s,
+            children: a(G, {
+              animate: Y,
+              initial: !1,
+              children: a(U, {
+                value: B,
+                children: a(d.footer, {
+                  ...E,
+                  ...j,
+                  className: h(Z, `framer-16ik1i3`, b, k),
+                  "data-framer-name": `Desktop`,
+                  layoutDependency: X,
+                  layoutId: `Wly5l3Qm2`,
+                  ref: o,
+                  style: {
+                    background: `linear-gradient(180deg, rgb(0, 0, 0) 0%, rgb(54, 1, 122) 100%)`,
+                    ...g,
+                  },
+                  ...F(
+                    {
+                      B8mozmnD_: { "data-framer-name": `Laptop` },
+                      Cc6u_c_NJ: { "data-framer-name": `Phone` },
+                      hHQocHGU0: { "data-framer-name": `Tablet` },
+                    },
+                    O,
+                    M
+                  ),
+                  children: c(d.div, {
+                    className: `framer-3ijvxn`,
+                    "data-framer-name": `Content`,
+                    layoutDependency: X,
+                    layoutId: `ZG6PJWOBr`,
+                    children: [
+                      c(d.div, {
+                        className: `framer-lhzior`,
+                        "data-framer-name": `Top`,
+                        layoutDependency: X,
+                        layoutId: `GNmoJeoI3`,
+                        children: [
+                          a(d.div, {
+                            className: `framer-4dasf7`,
+                            "data-framer-name": `Logo`,
+                            layoutDependency: X,
+                            layoutId: `KVrTx0XOE`,
+                            children: a(T, {
+                              background: {
+                                alt: ``,
+                                fit: `fit`,
+                                loading: _((m?.y || 0) + 120 + 0 + 0 + 0 + 0 + 0),
+                                pixelHeight: 68,
+                                pixelWidth: 155,
+                                positionX: `center`,
+                                positionY: `center`,
+                                sizes: `155px`,
+                                src: `../../assets/images/UEpiO4i7VjSoAnBmRzgJtNDVtZM.png`,
+                              },
+                              className: `framer-z6nfcc`,
+                              layoutDependency: X,
+                              layoutId: `xsucjh5At`,
+                              ...F(
+                                {
+                                  Cc6u_c_NJ: {
+                                    background: {
+                                      alt: ``,
+                                      fit: `fit`,
+                                      loading: _((m?.y || 0) + 120 + 0 + 0 + 0 + 0 + 0 + 0),
+                                      pixelHeight: 68,
+                                      pixelWidth: 155,
+                                      positionX: `center`,
+                                      positionY: `center`,
+                                      sizes: `155px`,
+                                      src: `../../assets/images/UEpiO4i7VjSoAnBmRzgJtNDVtZM.png`,
+                                    },
+                                  },
+                                },
+                                O,
+                                M
+                              ),
+                            }),
+                          }),
+                          a(d.div, {
+                            className: `framer-1gbj6n`,
+                            "data-framer-name": `Text`,
+                            layoutDependency: X,
+                            layoutId: `zXUdwmzVS`,
+                          }),
+                        ],
+                      }),
+                      a(d.div, {
+                        className: `framer-19cx8oh`,
+                        "data-framer-name": `Bottom`,
+                        layoutDependency: X,
+                        layoutId: `TbTsCmISQ`,
+                        children: c(I, {
+                          __framer__animate: { transition: H },
+                          __framer__animateOnce: !0,
+                          __framer__enter: V,
+                          __framer__styleAppearEffectEnabled: !0,
+                          __framer__threshold: 0.5,
+                          __perspectiveFX: !1,
+                          __smartComponentFX: !0,
+                          __targetOpacity: 1,
+                          className: `framer-1yl3rrx`,
+                          "data-framer-name": `Content`,
+                          layoutDependency: X,
+                          layoutId: `JMW0ugDE3`,
+                          style: { transformPerspective: 1200 },
+                          children: [
+                            c(d.div, {
+                              className: `framer-1g0v4sa`,
+                              "data-framer-name": `Content`,
+                              layoutDependency: X,
+                              layoutId: `yOKBVhLxf`,
+                              children: [
+                                a(d.div, {
+                                  className: `framer-773dqh`,
+                                  "data-framer-name": `Pieces/Column/Light`,
+                                  layoutDependency: X,
+                                  layoutId: `kfeZ1nJSH`,
+                                  children: a(d.div, {
+                                    className: `framer-in1a0m`,
+                                    "data-framer-name": `Items`,
+                                    layoutDependency: X,
+                                    layoutId: `IpJf1zy27`,
+                                    children: a(y, {
+                                      __fromCanvasComponent: !0,
+                                      children: a(i, {
+                                        children: a(d.p, {
+                                          style: {
+                                            "--font-selector": `RlM7Q2xhc2ggR3JvdGVzay1tZWRpdW0=`,
+                                            "--framer-font-family": `"Clash Grotesk", "Clash Grotesk Placeholder", sans-serif`,
+                                            "--framer-font-size": `40px`,
+                                            "--framer-font-weight": `500`,
+                                            "--framer-letter-spacing": `-0.6px`,
+                                            "--framer-line-height": `110%`,
+                                            "--framer-text-color": `var(--extracted-r6o4lv, var(--token-693c95a7-437f-4f3a-ba7a-01a1cf0dea15, rgb(244, 247, 250)))`,
+                                          },
+                                          children: a(D, {
+                                            href: { webPageId: `JpqpbMmlU` },
+                                            motionChild: !0,
+                                            nodeId: `v0rFp3mTK`,
+                                            openInNewTab: !1,
+                                            relValues: [],
+                                            scopeId: `CB7s7WxFI`,
+                                            smoothScroll: !1,
+                                            children: a(d.a, {
+                                              className: `framer-styles-preset-3650x3`,
+                                              "data-styles-preset": `C12WyjxqX`,
+                                              children: `Privacy policy`,
+                                            }),
+                                          }),
+                                        }),
+                                      }),
+                                      className: `framer-1hpmol7`,
+                                      "data-framer-name": `Templates/Elements/Footer/Title`,
+                                      fonts: [`FS;Clash Grotesk-medium`],
+                                      layoutDependency: X,
+                                      layoutId: `v0rFp3mTK`,
+                                      style: {
+                                        "--extracted-r6o4lv": `var(--token-693c95a7-437f-4f3a-ba7a-01a1cf0dea15, rgb(244, 247, 250))`,
+                                      },
+                                      verticalAlignment: `top`,
+                                      withExternalLayout: !0,
+                                    }),
+                                  }),
+                                }),
+                                c(d.div, {
+                                  className: `framer-4st5ur`,
+                                  "data-framer-name": `Menu`,
+                                  layoutDependency: X,
+                                  layoutId: `wKzMFGE_r`,
+                                  children: [
+                                    a(d.div, {
+                                      className: `framer-r5n1oq`,
+                                      "data-framer-name": `Pieces/Column/Light`,
+                                      layoutDependency: X,
+                                      layoutId: `N2nQ64VKi`,
+                                    }),
+                                    a(d.div, {
+                                      className: `framer-709xkg`,
+                                      "data-framer-name": `Pieces/Column/Light`,
+                                      layoutDependency: X,
+                                      layoutId: `I6jnWl4zc`,
+                                      children: a(d.div, {
+                                        className: `framer-sktxq2`,
+                                        "data-framer-name": `Items`,
+                                        layoutDependency: X,
+                                        layoutId: `SyHWbtHyB`,
+                                        children: a(y, {
+                                          __fromCanvasComponent: !0,
+                                          children: a(i, {
+                                            children: a(d.p, {
+                                              dir: `auto`,
+                                              style: {
+                                                "--font-selector": `RlM7Q2xhc2ggR3JvdGVzay1yZWd1bGFy`,
+                                                "--framer-font-family": `"Clash Grotesk", "Clash Grotesk Placeholder", sans-serif`,
+                                                "--framer-font-size": `20px`,
+                                                "--framer-line-height": `30px`,
+                                                "--framer-text-color": `var(--extracted-r6o4lv, var(--token-693c95a7-437f-4f3a-ba7a-01a1cf0dea15, rgb(244, 247, 250)))`,
+                                              },
+                                              children: a(D, {
+                                                href: `https://www.linkedin.com/company/78431933/`,
+                                                motionChild: !0,
+                                                nodeId: `Vmm0KYCzx`,
+                                                openInNewTab: !0,
+                                                relValues: [],
+                                                scopeId: `CB7s7WxFI`,
+                                                smoothScroll: !1,
+                                                children: a(d.a, {
+                                                  className: `framer-styles-preset-3650x3`,
+                                                  "data-styles-preset": `C12WyjxqX`,
+                                                  children: `LinkedIn`,
+                                                }),
+                                              }),
+                                            }),
+                                          }),
+                                          className: `framer-1xbds80`,
+                                          "data-framer-name": `Templates/Elements/Footer/Link`,
+                                          fonts: [`FS;Clash Grotesk-regular`],
+                                          layoutDependency: X,
+                                          layoutId: `Vmm0KYCzx`,
+                                          style: {
+                                            "--extracted-r6o4lv": `var(--token-693c95a7-437f-4f3a-ba7a-01a1cf0dea15, rgb(244, 247, 250))`,
+                                            "--framer-paragraph-spacing": `24px`,
+                                          },
+                                          verticalAlignment: `top`,
+                                          withExternalLayout: !0,
+                                        }),
+                                      }),
+                                    }),
+                                  ],
+                                }),
+                              ],
+                            }),
+                            a(d.div, {
+                              className: `framer-1oj2ru5`,
+                              "data-framer-name": `Copyright`,
+                              layoutDependency: X,
+                              layoutId: `d6eAgBt_I`,
+                              children: a(y, {
+                                __fromCanvasComponent: !0,
+                                children: a(i, {
+                                  children: a(d.p, {
+                                    dir: `auto`,
+                                    style: {
+                                      "--font-selector": `R0Y7RE0gU2Fucy1yZWd1bGFy`,
+                                      "--framer-font-family": `"DM Sans", "DM Sans Placeholder", sans-serif`,
+                                      "--framer-letter-spacing": `-0.16px`,
+                                      "--framer-line-height": `130%`,
+                                      "--framer-text-color": `var(--extracted-r6o4lv, rgb(255, 255, 255))`,
+                                    },
+                                    children: `© 2026 All rights reserved`,
+                                  }),
+                                }),
+                                className: `framer-q86csp`,
+                                "data-framer-name": `© copyright`,
+                                fonts: [`GF;DM Sans-regular`],
+                                layoutDependency: X,
+                                layoutId: `pgoIpWf7d`,
+                                style: {
+                                  "--extracted-r6o4lv": `rgb(255, 255, 255)`,
+                                  "--framer-paragraph-spacing": `30px`,
+                                },
+                                verticalAlignment: `top`,
+                                withExternalLayout: !0,
+                              }),
+                            }),
+                          ],
+                        }),
+                      }),
+                    ],
+                  }),
+                }),
+              }),
+            }),
+          });
+        }),
+        [
+          `@supports (aspect-ratio: 1) { body { --framer-aspect-ratio-supported: auto; } }`,
+          `.framer-sHXjm.framer-102y2ay, .framer-sHXjm .framer-102y2ay { display: block; }`,
+          `.framer-sHXjm.framer-16ik1i3 { align-content: center; align-items: center; display: flex; flex-direction: column; flex-wrap: nowrap; gap: 64px; height: min-content; justify-content: flex-start; overflow: hidden; padding: 120px 24px 50px 24px; position: relative; width: 1440px; }`,
+          `.framer-sHXjm .framer-3ijvxn { align-content: flex-start; align-items: flex-start; display: flex; flex: none; flex-direction: column; flex-wrap: nowrap; gap: 48px; height: min-content; justify-content: center; max-width: 1240px; overflow: hidden; padding: 0px; position: relative; width: 100%; }`,
+          `.framer-sHXjm .framer-lhzior { align-content: flex-start; align-items: flex-start; display: flex; flex: none; flex-direction: row; flex-wrap: nowrap; gap: 48px; height: min-content; justify-content: center; overflow: hidden; padding: 0px; position: relative; width: 100%; }`,
+          `.framer-sHXjm .framer-4dasf7 { align-content: center; align-items: center; display: flex; flex: 1 0 0px; flex-direction: row; flex-wrap: nowrap; gap: 10px; height: 42px; justify-content: flex-start; overflow: visible; padding: 0px; position: relative; width: 1px; }`,
+          `.framer-sHXjm .framer-z6nfcc { flex: none; height: 42px; position: relative; width: 155px; }`,
+          `.framer-sHXjm .framer-1gbj6n { align-content: center; align-items: center; display: flex; flex: 1 0 0px; flex-direction: column; flex-wrap: nowrap; gap: 100px; height: min-content; justify-content: flex-start; min-height: 45px; overflow: hidden; padding: 0px; position: relative; width: 1px; }`,
+          `.framer-sHXjm .framer-19cx8oh { align-content: flex-end; align-items: flex-end; display: flex; flex: none; flex-direction: row; flex-wrap: nowrap; gap: 0px; height: min-content; justify-content: flex-start; overflow: hidden; padding: 96px 0px 0px 0px; position: relative; width: 100%; }`,
+          `.framer-sHXjm .framer-1yl3rrx { align-content: flex-start; align-items: flex-start; display: flex; flex: none; flex-direction: column; flex-wrap: nowrap; gap: 80px; height: min-content; justify-content: flex-start; overflow: hidden; padding: 0px; position: relative; width: 100%; }`,
+          `.framer-sHXjm .framer-1g0v4sa { align-content: flex-start; align-items: flex-start; display: flex; flex: none; flex-direction: row; flex-wrap: nowrap; gap: 80px; height: min-content; justify-content: flex-start; overflow: visible; padding: 0px; position: relative; width: 100%; }`,
+          `.framer-sHXjm .framer-773dqh, .framer-sHXjm .framer-709xkg { align-content: flex-start; align-items: flex-start; display: flex; flex: 1 0 0px; flex-direction: row; flex-wrap: nowrap; gap: 10px; height: min-content; justify-content: flex-start; overflow: visible; padding: 0px; position: relative; width: 1px; }`,
+          `.framer-sHXjm .framer-in1a0m { align-content: flex-start; align-items: flex-start; display: flex; flex: none; flex-direction: column; flex-wrap: nowrap; gap: 16px; height: min-content; justify-content: flex-start; overflow: visible; padding: 0px; position: relative; width: 354px; }`,
+          `.framer-sHXjm .framer-1hpmol7, .framer-sHXjm .framer-1xbds80, .framer-sHXjm .framer-q86csp { flex: none; height: auto; position: relative; white-space: pre; width: auto; }`,
+          `.framer-sHXjm .framer-4st5ur { align-content: flex-start; align-items: flex-start; display: flex; flex: 1 0 0px; flex-direction: row; flex-wrap: nowrap; gap: 32px; height: min-content; justify-content: flex-start; overflow: hidden; padding: 0px; position: relative; width: 1px; }`,
+          `.framer-sHXjm .framer-r5n1oq { align-content: flex-start; align-items: flex-start; display: flex; flex: 1 0 0px; flex-direction: row; flex-wrap: nowrap; gap: 10px; height: min-content; justify-content: flex-start; min-height: 144px; overflow: visible; padding: 0px; position: relative; width: 1px; }`,
+          `.framer-sHXjm .framer-sktxq2 { align-content: flex-start; align-items: flex-start; display: flex; flex: 1 0 0px; flex-direction: column; flex-wrap: nowrap; gap: 8px; height: min-content; justify-content: flex-start; overflow: visible; padding: 0px; position: relative; width: 1px; }`,
+          `.framer-sHXjm .framer-1oj2ru5 { align-content: flex-start; align-items: flex-start; display: flex; flex: none; flex-direction: row; flex-wrap: nowrap; height: min-content; justify-content: space-between; overflow: visible; padding: 10px 0px 10px 0px; position: relative; width: 100%; }`,
+          `.framer-sHXjm.framer-v-pgz7w7.framer-16ik1i3 { overflow: auto; width: 370px; }`,
+          `.framer-sHXjm.framer-v-pgz7w7 .framer-lhzior, .framer-sHXjm.framer-v-pgz7w7 .framer-1g0v4sa { flex-direction: column; }`,
+          `.framer-sHXjm.framer-v-pgz7w7 .framer-4dasf7, .framer-sHXjm.framer-v-pgz7w7 .framer-773dqh, .framer-sHXjm.framer-v-pgz7w7 .framer-r5n1oq, .framer-sHXjm.framer-v-pgz7w7 .framer-709xkg { flex: none; width: 100%; }`,
+          `.framer-sHXjm.framer-v-pgz7w7 .framer-1gbj6n { flex: none; gap: 48px; width: 100%; }`,
+          `.framer-sHXjm.framer-v-pgz7w7 .framer-19cx8oh { flex-direction: column; padding: 48px 0px 0px 0px; }`,
+          `.framer-sHXjm.framer-v-pgz7w7 .framer-4st5ur { flex: none; flex-direction: column; width: 100%; }`,
+          `.framer-sHXjm.framer-v-3364iy.framer-16ik1i3 { width: 1000px; }`,
+          `.framer-sHXjm.framer-v-qm3q4g.framer-16ik1i3 { width: 810px; }`,
+          ...M,
+        ],
+        `framer-sHXjm`
+      )),
+      (Y = J),
+      (J.displayName = `Footer`),
+      (J.defaultProps = { height: 624, width: 1440 }),
+      b(J, {
+        variant: {
+          options: [`Wly5l3Qm2`, `Cc6u_c_NJ`, `B8mozmnD_`, `hHQocHGU0`],
+          optionTitles: [`Desktop`, `Phone`, `Laptop`, `Tablet`],
+          title: `Variant`,
+          type: w.Enum,
+        },
+      }),
+      k(
+        J,
+        [
+          {
+            explicitInter: !0,
+            fonts: [
+              {
+                cssFamilyName: `Clash Grotesk`,
+                source: `fontshare`,
+                style: `normal`,
+                uiFamilyName: `Clash Grotesk`,
+                url: `../../assets/misc/DJS4RYGIUYUXJQOHY5VCZPKSTXUSHTSP.woff2`,
+                weight: `500`,
+              },
+              {
+                cssFamilyName: `Clash Grotesk`,
+                source: `fontshare`,
+                style: `normal`,
+                uiFamilyName: `Clash Grotesk`,
+                url: `../../assets/misc/MJQFMMOTEGNXDVM7HBBDTQHTVB2M7Y6G.woff2`,
+                weight: `400`,
+              },
+              {
+                cssFamilyName: `DM Sans`,
+                source: `google`,
+                style: `normal`,
+                uiFamilyName: `DM Sans`,
+                url: `https://fonts.gstatic.com/s/dmsans/v17/rP2tp2ywxg089UriI5-g4vlH9VoD8CmcqZG40F9JadbnoEwAopxhS2f3ZGMZpg.woff2`,
+                weight: `400`,
+              },
+            ],
+          },
+          ...g(j),
+        ],
+        { supportsExplicitInterCodegen: !0 }
+      ));
+  }),
+  Z,
+  Q,
+  $,
+  ee = e(() => {
+    (A(),
+      O.loadFonts([`FS;Clash Grotesk-regular`, `FS;Clash Grotesk-bold`]),
+      (Z = [
+        {
+          explicitInter: !0,
+          fonts: [
+            {
+              family: `Clash Grotesk`,
+              source: `fontshare`,
+              style: `normal`,
+              url: `../../assets/misc/MJQFMMOTEGNXDVM7HBBDTQHTVB2M7Y6G.woff2`,
+              weight: `400`,
+            },
+            {
+              family: `Clash Grotesk`,
+              source: `fontshare`,
+              style: `normal`,
+              url: `https://framerusercontent.com/third-party-assets/fontshare/wf/P6VJ47S3OYMUC7HYSJLTK7PEIK5O2NPQ/TK62VLUWA76PMTK2XWBNDZB7QVXJGYE3/I5W5NEJGYVFUC5I4XOXVET63OE5PSVHJ.woff2`,
+              weight: `700`,
+            },
+          ],
+        },
+      ]),
+      (Q = [
+        `.framer-GBQ8Z .framer-styles-preset-ag3p86:not(.rich-text-wrapper), .framer-GBQ8Z .framer-styles-preset-ag3p86.rich-text-wrapper h1 { --framer-font-family: "Clash Grotesk", "Clash Grotesk Placeholder", sans-serif; --framer-font-family-bold: "Clash Grotesk", "Clash Grotesk Placeholder", sans-serif; --framer-font-size: 64px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-letter-spacing: 0px; --framer-line-height: 115%; --framer-paragraph-spacing: 0px; --framer-text-alignment: start; --framer-text-color: #333333; --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }`,
+        `@media (max-width: 1439px) and (min-width: 1000px) { .framer-GBQ8Z .framer-styles-preset-ag3p86:not(.rich-text-wrapper), .framer-GBQ8Z .framer-styles-preset-ag3p86.rich-text-wrapper h1 { --framer-font-family: "Clash Grotesk", "Clash Grotesk Placeholder", sans-serif; --framer-font-family-bold: "Clash Grotesk", "Clash Grotesk Placeholder", sans-serif; --framer-font-size: 60px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-letter-spacing: 0px; --framer-line-height: 115%; --framer-paragraph-spacing: 0px; --framer-text-alignment: start; --framer-text-color: #333333; --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; } }`,
+        `@media (max-width: 999px) and (min-width: 810px) { .framer-GBQ8Z .framer-styles-preset-ag3p86:not(.rich-text-wrapper), .framer-GBQ8Z .framer-styles-preset-ag3p86.rich-text-wrapper h1 { --framer-font-family: "Clash Grotesk", "Clash Grotesk Placeholder", sans-serif; --framer-font-family-bold: "Clash Grotesk", "Clash Grotesk Placeholder", sans-serif; --framer-font-size: 48px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-letter-spacing: 0px; --framer-line-height: 115%; --framer-paragraph-spacing: 0px; --framer-text-alignment: start; --framer-text-color: #333333; --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; } }`,
+        `@media (max-width: 809px) and (min-width: 0px) { .framer-GBQ8Z .framer-styles-preset-ag3p86:not(.rich-text-wrapper), .framer-GBQ8Z .framer-styles-preset-ag3p86.rich-text-wrapper h1 { --framer-font-family: "Clash Grotesk", "Clash Grotesk Placeholder", sans-serif; --framer-font-family-bold: "Clash Grotesk", "Clash Grotesk Placeholder", sans-serif; --framer-font-size: 36px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-letter-spacing: 0px; --framer-line-height: 115%; --framer-paragraph-spacing: 0px; --framer-text-alignment: start; --framer-text-color: #333333; --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; } }`,
+      ]),
+      ($ = `framer-GBQ8Z`));
+  });
+export { Y as a, ee as i, Q as n, X as o, Z as r, $ as t };
+//# sourceMappingURL=Q97DI0_Bf.kahcm8Rp.mjs.map

@@ -1,0 +1,19 @@
+{
+  "rewrites": [
+    {
+      "source": "/privacy-policy",
+      "destination": "/subpages/privacy-policy.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/scripts/(.*).mjs",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/javascript; charset=utf-8"
+        }
+      ]
+    }
+  ]
+}
